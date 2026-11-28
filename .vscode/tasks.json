@@ -1,0 +1,22 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "tinygo: build workspace",
+			"command": "tinygo",
+			"args": [
+				"build",
+				"-target=pico2-w",
+				"-o",
+				"build/output.elf",
+				"."
+			],
+			"problemMatcher": [
+				"$go"
+			],
+			"group": "build",
+			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; go build ./..."
+		}
+	]
+}

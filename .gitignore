@@ -57,3 +57,5 @@ go.work.sum
 
 # TinyGo
 *.elf
+*.uf2
+/build/

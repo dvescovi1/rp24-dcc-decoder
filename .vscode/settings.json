@@ -1,0 +1,13 @@
+{
+	"tinygo.autoDetectSDK": true,
+	"tinygo.sdk.paths": [
+		"C:\\Users\\dvesc\\scoop\\apps\\tinygo\\current"
+	],
+	"tinygo.sdk.current": "C:\\Users\\dvesc\\scoop\\apps\\tinygo\\current",
+	"tinygo.target": "pico2-w",
+	"go.buildTags": "cortexm,baremetal,linux,arm,rp2350,rp,pico2,pico2-w,cyw43439",
+	"go.toolsEnvVars": {
+		"GOOS": "linux",
+		"GOARCH": "arm"
+	}
+}
