@@ -16,8 +16,28 @@
 			"problemMatcher": [
 				"$go"
 			],
+			"dependsOn": "tinygo: build UF2",
 			"group": "build",
 			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; tinygo build -target=pico2-w -opt=1 -o build/${workspaceFolderBasename}.elf ."
+		},
+		{
+			"type": "shell",
+			"label": "tinygo: build UF2",
+			"command": "tinygo",
+			"args": [
+				"build",
+				"-target=pico2-w",
+				"-opt=1",
+				"-o",
+				"build/${workspaceFolderBasename}.uf2",
+				"."
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": [
+				"$go"
+			]
 		},
 		{
 			"type": "shell",
