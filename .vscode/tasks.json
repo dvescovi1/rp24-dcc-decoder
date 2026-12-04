@@ -17,6 +17,25 @@
 			],
 			"group": "build",
 			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; go build ./..."
+		},
+		{
+			"type": "shell",
+			"label": "tinygo: build for debugging",
+			"command": "tinygo",
+			"args": [
+				"build",
+				"-target=pico2-w",
+				"-opt=1",
+				"-o",
+				"build/output.elf",
+				"."
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": [
+				"$go"
+			]
 		}
 	]
 }

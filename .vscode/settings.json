@@ -9,5 +9,6 @@
 	"go.toolsEnvVars": {
 		"GOOS": "linux",
 		"GOARCH": "arm"
-	}
+	},
+	"tinygo.port": "COM9"
 }
