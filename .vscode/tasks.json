@@ -8,15 +8,16 @@
 			"args": [
 				"build",
 				"-target=pico2-w",
+				"-opt=1",
 				"-o",
-				"build/output.elf",
+				"build/${workspaceFolderBasename}.elf",
 				"."
 			],
 			"problemMatcher": [
 				"$go"
 			],
 			"group": "build",
-			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; go build ./..."
+			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; tinygo build -target=pico2-w -opt=1 -o build/${workspaceFolderBasename}.elf ."
 		},
 		{
 			"type": "shell",
@@ -27,7 +28,7 @@
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
-				"build/output.elf",
+				"build/${workspaceFolderBasename}.elf",
 				"."
 			],
 			"options": {
