@@ -64,7 +64,10 @@
 			"command": "tinygo",
 			"args": [
 				"build",
-				"-tags=rp,mule",
+				{
+					"value": "-tags=rp,mule",
+					"quoting": "strong"
+				},
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
@@ -76,7 +79,7 @@
 			],
 			"dependsOn": "tinygo: build UF2 (mule)",
 			"group": "build",
-			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; tinygo build -tags=rp,mule -target=pico2-w -opt=1 -o build/${workspaceFolderBasename}.elf ."
+			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; tinygo build \"-tags=rp,mule\" -target=pico2-w -opt=1 -o build/${workspaceFolderBasename}.elf ."
 		},
 		{
 			"type": "shell",
@@ -84,7 +87,10 @@
 			"command": "tinygo",
 			"args": [
 				"build",
-				"-tags=rp,mule",
+				{
+					"value": "-tags=rp,mule",
+					"quoting": "strong"
+				},
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
@@ -104,7 +110,10 @@
 			"command": "tinygo",
 			"args": [
 				"build",
-				"-tags=rp,mule",
+				{
+					"value": "-tags=rp,mule",
+					"quoting": "strong"
+				},
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
