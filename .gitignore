@@ -2,7 +2,7 @@
 # Format documentation: https://kicad.org/help/file-formats/
 
 # Temporary files
-.history/
+**/.history/
 *.000
 *.bak
 *.bck
