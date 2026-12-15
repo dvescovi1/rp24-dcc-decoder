@@ -10,5 +10,5 @@
 		"GOOS": "linux",
 		"GOARCH": "arm"
 	},
-	"tinygo.port": "COM13"
+	"tinygo.port": "COM12"
 }
