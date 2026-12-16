@@ -279,7 +279,7 @@ func (d *Decoder) CVCallback() shared.CVCallbackFunc {
 		case 113:
 			// Set watchdog timeout in 32.768ms steps
 			// Controls when the decoder will reset when running on a keepalive capacitor
-			//			ms := float32(max(1, value)) * 32.768
+			//TODO:			ms := float32(max(1, value)) * 32.768
 			//			d.hw.WatchdogSet(time.Duration(ms) * time.Millisecond)
 		}
 

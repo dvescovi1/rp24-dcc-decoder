@@ -71,7 +71,7 @@
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
-				"build/${workspaceFolderBasename}.elf",
+				"build/${workspaceFolderBasename}-mule.elf",
 				"."
 			],
 			"problemMatcher": [
@@ -79,7 +79,7 @@
 			],
 			"dependsOn": "tinygo: build UF2 (mule)",
 			"group": "build",
-			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; tinygo build \"-tags=rp,mule\" -target=pico2-w -opt=1 -o build/${workspaceFolderBasename}.elf ."
+			"detail": "cd c:\\GitHub\\dvescovi1\\rp24-dcc-decoder; tinygo build \"-tags=rp,mule\" -target=pico2-w -opt=1 -o build/${workspaceFolderBasename}-mule.elf ."
 		},
 		{
 			"type": "shell",
@@ -94,7 +94,7 @@
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
-				"build/${workspaceFolderBasename}.uf2",
+				"build/${workspaceFolderBasename}-mule.uf2",
 				"."
 			],
 			"options": {
@@ -117,7 +117,7 @@
 				"-target=pico2-w",
 				"-opt=1",
 				"-o",
-				"build/${workspaceFolderBasename}.elf",
+				"build/${workspaceFolderBasename}-mule-debug.elf",
 				"."
 			],
 			"options": {

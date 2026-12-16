@@ -10,5 +10,6 @@
 		"GOOS": "linux",
 		"GOARCH": "arm"
 	},
-	"tinygo.port": "COM12"
+	"tinygo.port": "COM7",
+	"tinygo.serialBaudRate": 115200
 }
