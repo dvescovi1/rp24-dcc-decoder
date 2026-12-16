@@ -44,6 +44,21 @@
             "showDevDebugOutput": "raw",
             "breakAfterReset": true,
             "postLaunchCommands": ["monitor cortex_m vector_catch hard_err"]
+        },
+        {
+            "name": "Pico 2 W (SWD) mule attach",
+            "type": "cortex-debug",
+            "request": "attach",
+            "servertype": "openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${workspaceFolder}\\build\\${workspaceFolderBasename}-mule-debug.elf",
+            "armToolchainPath": "${env:USERPROFILE}\\.pico-sdk\\toolchain\\15_2_Rel1\\bin",
+            "serverpath": "${env:USERPROFILE}\\.pico-sdk\\openocd\\0.12.0+dev\\openocd.exe",
+            "searchDir": ["${env:USERPROFILE}\\.pico-sdk\\openocd\\0.12.0+dev\\scripts"],
+            "configFiles": ["interface/cmsis-dap.cfg", "target/rp2350.cfg"],
+            "openOCDLaunchCommands": ["adapter speed 1000","reset_config none"],
+            "showDevDebugOutput": "raw",
+            "postAttachCommands": ["monitor cortex_m vector_catch hard_err"]
         }
     ]
 }
