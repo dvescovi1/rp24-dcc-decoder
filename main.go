@@ -59,6 +59,17 @@ func main() {
 		}
 	}
 
+	go func() {
+		ledEnabled := false
+		ticker := time.NewTicker(300 * time.Millisecond)
+		defer ticker.Stop()
+
+		for range ticker.C {
+			ledEnabled = !ledEnabled
+			hw.StatusLED(ledEnabled)
+		}
+	}()
+
 	go m.Run()
 	go m.RunEMF()
 	d.Monitor()
